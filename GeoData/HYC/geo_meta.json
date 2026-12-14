@@ -1,0 +1,84 @@
+{
+ "origin_wgs84_lonlat": [
+  106.5743335,
+  29.5650455
+ ],
+ "end_wgs84_lonlat": [
+  106.5761598,
+  29.5656251
+ ],
+ "elevation_at_ue_0_m": 187.5,
+ "x_ccw_from_east_deg": 19.952393187329996,
+ "projection": "+proj=aeqd +lat_0=29.5650455 +lon_0=106.5743335 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs",
+ "facade_length_m": 188.27623902424088,
+ "footprint_m2": 12559.775206940616,
+ "ue_scale_cm_per_m": 100,
+ "heightmap": {
+  "file": "HYC_1009.r16",
+  "width": 1009,
+  "height": 1009,
+  "scale_xyz": [
+   125,
+   125,
+   100
+  ],
+  "actor_xyz_cm": [
+   -53000.0,
+   -93000.0,
+   0
+  ],
+  "order": "row major, +X east-northeast, +Y south-southeast, unsigned little endian Z = 32768 + 128 * (elevation - datum in metres)",
+  "components": 8,
+  "sections_per_axis": 2,
+  "section_quads": 63
+ },
+ "river_level_m": 168.0,
+ "range_m": [
+  158.0,
+  287.6328125
+ ],
+ "checks": [
+  [
+   80,
+   -300,
+   "water bed",
+   168.0,
+   158.0
+  ],
+  [
+   80,
+   -25,
+   "below north sidewalk",
+   175.753,
+   174.719
+  ],
+  [
+   80,
+   0,
+   "beneath front",
+   204.451,
+   186.5
+  ],
+  [
+   80,
+   80,
+   "beneath Cangbai",
+   246.366,
+   227.453
+  ],
+  [
+   -40,
+   29,
+   "cliff base",
+   241.241,
+   186.711
+  ],
+  [
+   160,
+   145,
+   "background relief",
+   268.256,
+   231.875
+  ]
+ ]
+}
